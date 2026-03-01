@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kalkulator Nikah</title>
+</head>
+<body>
+
+<h2>Kalkulator Biaya Nikah</h2>
+
+<input type="number" id="tamu" placeholder="Jumlah Tamu"><br><br>
+<input type="number" id="catering" placeholder="Harga Catering per Orang"><br><br>
+<input type="number" id="mahar" placeholder="Mahar"><br><br>
+
+<button onclick="hitungTotal()">Hitung</button>
+
+<p id="hasil"></p>
+
+<script>
+function hitungTotal() {
+  let tamu = document.getElementById("tamu").value;
+  let catering = document.getElementById("catering").value;
+  let mahar = document.getElementById("mahar").value;
+
+  let total = (tamu * catering) + Number(mahar);
+
+  document.getElementById("hasil").innerText = 
+    "Total Biaya: Rp " + total;
+}
+</script>
+
+</body>
+</html>
